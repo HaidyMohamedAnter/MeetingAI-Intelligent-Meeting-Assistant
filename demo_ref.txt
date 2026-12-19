@@ -1,0 +1,17 @@
+Okay, let's start. Today we need to agree on three things: the main features of the study app, the budget, and the deadline for the first version.
+Sounds good. I think the most important feature is a shared calendar, so everyone can see when the next study session is.
+I agree, but we also need reminders. People forget sessions all the time, so a notification one hour before would really help.
+Good point. What about the chat? Do we build our own, or just link to a WhatsApp group?
+Building our own chat takes a lot of time. For the first version, I would just link to a WhatsApp group.
+Yeah, that's simpler. We can add a real chat later if the users ask for it.
+We don't need much. The server costs about ten dollars a month, and the design tools are free for students.
+What about testing? We need at least twenty students to try the app before we launch it.
+Right. Could you prepare a short survey for them?
+Sure. I'll write five questions and share the link by Sunday.
+And I can handle the calendar screen. I already made a rough sketch last night.
+Then I'll take the reminders and the notifications.
+Perfect. So the deadline for the first version is the end of January. Does that work for everyone?
+It's a bit tight, but I think it's possible if we meet every week.
+Fine with me.
+Same here.
+Great. Let's meet again next Thursday at six to check our progress. Thanks, everyone.
